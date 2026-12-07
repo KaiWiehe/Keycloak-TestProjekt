@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  WAY B — THE SAME LOGIN, BUT WITH keycloak-js
+ *  THE SAME LOGIN, BUT WITH keycloak-js
  * ============================================================================
  *
  *  Gleiches Ziel wie `manual.js`, gleiche Reihenfolge, nur macht die Bibliothek

@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  WAY A — SIGNING IN WITH KEYCLOAK, BY HAND
+ *  SIGNING IN WITH KEYCLOAK, BY HAND
  * ============================================================================
  *
  *  Authorization Code Flow mit PKCE, ohne Bibliothek. Nur `fetch`, `crypto`
@@ -549,7 +549,7 @@ const start = async () => {
   if (!window.isSecureContext || !window.crypto?.subtle) {
     logError(
       `Not a secure context (${window.location.origin}). Without crypto.subtle the PKCE challenge ` +
-        'cannot be computed. Open the page via http://localhost. Way B still works here.'
+        'cannot be computed. Open the page via http://localhost. The keycloak-js page still works here.'
     )
     loginButton.disabled = true
     return
